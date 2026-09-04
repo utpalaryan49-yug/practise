@@ -1,2 +1,3 @@
 # YUG
-better than anyone
+getting better everday
+
