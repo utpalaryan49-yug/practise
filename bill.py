@@ -1,0 +1,5 @@
+b = float(input("enter the total amount of bill : "))
+f = int(input("no of friends"))
+print("total that everyone has to pay is :",b/f)
+print(type(b))
+print(type(f))

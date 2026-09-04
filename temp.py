@@ -1,0 +1,5 @@
+c = float(input("enter the temperature in celcius :"))
+faherinheit = float( c* 9/5 + 32)
+kelvin = float( c + 273.15)
+print("temperature in faranheit :",faherinheit)
+print("temperature in kelvin : ",kelvin)
