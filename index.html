@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utpal Kant | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Utpal<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"   class="nav-link">Home</a></li>
+        <li><a href="#about"  class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">👋 Hello, World! I'm</p>
+      <h1 class="hero-name">
+        <span class="gradient-text">Utpal Kant</span>
+      </h1>
+      <div class="typewriter-wrapper">
+        <span class="static-text">I'm a&nbsp;</span>
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        Crafting scalable web applications from pixel-perfect frontends to rock-solid backends.
+        Turning complex problems into elegant digital solutions.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> Let's Talk
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/utpalkant" target="_blank" rel="noopener" class="social-icon" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/utpalkant" target="_blank" rel="noopener" class="social-icon" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://twitter.com/utpalkant" target="_blank" rel="noopener" class="social-icon" title="Twitter">
+          <i class="fab fa-x-twitter"></i>
+        </a>
+        <a href="mailto:utpalkant@email.com" class="social-icon" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// about_me</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <span class="avatar-initials">UK</span>
+            </div>
+          </div>
+          <div class="avatar-status">
+            <span class="status-dot"></span> Available for hire
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>Full Stack Developer &amp; Problem Solver</h3>
+          <p>
+            Hi! I'm <strong>Utpal Kant</strong>, a passionate Full Stack Developer who loves turning ideas into
+            reality through clean, efficient, and scalable code. I thrive at the intersection of design and
+            engineering — building products that are not just functional, but delightful to use.
+          </p>
+          <p>
+            With experience across the entire web development stack, I enjoy working with modern JavaScript
+            frameworks, building RESTful &amp; GraphQL APIs, and deploying cloud-native applications. I believe
+            great software is built with collaboration, curiosity, and a constant desire to learn.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Years Coding</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Tech Stacks</span>
+            </div>
+          </div>
+          <a href="resume.pdf" download class="btn btn-primary" style="width:fit-content">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SKILLS ══════════ -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// tech_stack</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3><i class="fas fa-paintbrush"></i> Frontend</h3>
+          <div class="skill-pills">
+            <span class="pill pill-blue">React.js</span>
+            <span class="pill pill-blue">Next.js</span>
+            <span class="pill pill-blue">TypeScript</span>
+            <span class="pill pill-blue">Tailwind CSS</span>
+            <span class="pill pill-blue">HTML5</span>
+            <span class="pill pill-blue">CSS3 / SASS</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-pills">
+            <span class="pill pill-green">Node.js</span>
+            <span class="pill pill-green">Express.js</span>
+            <span class="pill pill-green">Python</span>
+            <span class="pill pill-green">FastAPI</span>
+            <span class="pill pill-green">REST APIs</span>
+            <span class="pill pill-green">GraphQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-database"></i> Database</h3>
+          <div class="skill-pills">
+            <span class="pill pill-yellow">MongoDB</span>
+            <span class="pill pill-yellow">PostgreSQL</span>
+            <span class="pill pill-yellow">MySQL</span>
+            <span class="pill pill-yellow">Redis</span>
+            <span class="pill pill-yellow">Firebase</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-cloud"></i> DevOps &amp; Tools</h3>
+          <div class="skill-pills">
+            <span class="pill pill-purple">Docker</span>
+            <span class="pill pill-purple">Git &amp; GitHub</span>
+            <span class="pill pill-purple">AWS</span>
+            <span class="pill pill-purple">Vercel</span>
+            <span class="pill pill-purple">Linux</span>
+            <span class="pill pill-purple">CI/CD</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PROJECTS ══════════ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// featured_projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-index="01">
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/utpalkant/shopflow" target="_blank" rel="noopener" title="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://shopflow-demo.vercel.app" target="_blank" rel="noopener" title="Live Demo">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">ShopFlow — E-Commerce Platform</h3>
+          <p class="project-desc">
+            A full-featured e-commerce platform with real-time inventory management, secure payment
+            integration via Stripe, JWT authentication, and an admin dashboard for product and order management.
+          </p>
+          <div class="project-tech">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>Stripe</span>
+            <span>Redis</span>
+          </div>
+          <div class="project-highlights">
+            <span><i class="fas fa-check-circle"></i> Real-time cart sync</span>
+            <span><i class="fas fa-check-circle"></i> Admin analytics</span>
+            <span><i class="fas fa-check-circle"></i> Email notifications</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card featured" data-index="02">
+          <div class="project-featured-badge">⭐ Featured</div>
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/utpalkant/chatwave" target="_blank" rel="noopener" title="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://chatwave-demo.vercel.app" target="_blank" rel="noopener" title="Live Demo">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">ChatWave — Real-time Chat App</h3>
+          <p class="project-desc">
+            A WhatsApp-inspired real-time messaging application supporting group chats, file sharing,
+            typing indicators, read receipts, and end-to-end encryption. Handles 1000+ concurrent users.
+          </p>
+          <div class="project-tech">
+            <span>Next.js</span>
+            <span>Socket.io</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+            <span>AWS S3</span>
+          </div>
+          <div class="project-highlights">
+            <span><i class="fas fa-check-circle"></i> WebSocket architecture</span>
+            <span><i class="fas fa-check-circle"></i> File &amp; media sharing</span>
+            <span><i class="fas fa-check-circle"></i> E2E encryption</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-index="03">
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/utpalkant/devmind" target="_blank" rel="noopener" title="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://devmind-demo.vercel.app" target="_blank" rel="noopener" title="Live Demo">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">DevMind — AI Code Review Tool</h3>
+          <p class="project-desc">
+            An AI-powered code review assistant that integrates with GitHub PRs to provide intelligent
+            feedback, detect bugs, suggest optimizations, and enforce coding standards — powered by OpenAI GPT.
+          </p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>OpenAI</span>
+            <span>GitHub API</span>
+            <span>React</span>
+          </div>
+          <div class="project-highlights">
+            <span><i class="fas fa-check-circle"></i> GitHub PR integration</span>
+            <span><i class="fas fa-check-circle"></i> AI bug detection</span>
+            <span><i class="fas fa-check-circle"></i> Custom rule engine</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ HOBBIES ══════════ -->
+  <section class="hobbies section" id="hobbies">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// beyond_code</span>
+        <h2 class="section-title">What I Do for Fun</h2>
+      </div>
+      <div class="hobbies-grid">
+
+        <div class="hobby-card">
+          <div class="hobby-icon-wrap" style="--hue: 220;">
+            <i class="fas fa-chess"></i>
+          </div>
+          <h3>Chess ♟️</h3>
+          <p>
+            A chess enthusiast with a rating above 1500 on Chess.com. I love the strategic depth, pattern
+            recognition, and the thrill of a well-executed endgame. Chess sharpens my analytical thinking in code too!
+          </p>
+          <span class="hobby-tag">Strategy &amp; Logic</span>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-icon-wrap" style="--hue: 150;">
+            <i class="fas fa-mountain-sun"></i>
+          </div>
+          <h3>Trekking 🏔️</h3>
+          <p>
+            I find peace and perspective on mountain trails. From weekend hikes to multi-day treks in the
+            Himalayas, nature recharges my creative energy. Every summit teaches me that every big problem has
+            a step-by-step solution.
+          </p>
+          <span class="hobby-tag">Adventure &amp; Nature</span>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-icon-wrap" style="--hue: 30;">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <h3>Reading &amp; Learning 📚</h3>
+          <p>
+            From tech books like <em>Clean Code</em> and <em>DDIA</em> to philosophy and science fiction —
+            I'm a voracious reader. Continuous learning is a lifestyle. Currently reading:
+            <em>The Pragmatic Programmer</em>.
+          </p>
+          <span class="hobby-tag">Knowledge &amp; Growth</span>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-icon-wrap" style="--hue: 280;">
+            <i class="fas fa-gamepad"></i>
+          </div>
+          <h3>Gaming 🎮</h3>
+          <p>
+            Avid gamer who enjoys strategy games and open-world RPGs. Gaming teaches me about UX design,
+            system thinking, and how to create engaging user experiences. Currently hooked on
+            <em>Elden Ring</em>.
+          </p>
+          <span class="hobby-tag">Fun &amp; Creativity</span>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-icon-wrap" style="--hue: 350;">
+            <i class="fas fa-music"></i>
+          </div>
+          <h3>Music 🎵</h3>
+          <p>
+            Music fuels my focus during long coding sessions. I play the guitar and love discovering new
+            genres — from lo-fi hip-hop and indie rock to classical Hindustani ragas. Music and code both
+            follow beautiful patterns.
+          </p>
+          <span class="hobby-tag">Art &amp; Expression</span>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-icon-wrap" style="--hue: 180;">
+            <i class="fas fa-camera"></i>
+          </div>
+          <h3>Photography 📸</h3>
+          <p>
+            I love capturing moments — especially street photography and landscapes from my treks. Photography
+            trains my eye for composition, contrast, and detail — skills that directly improve my UI/UX design
+            sensibility.
+          </p>
+          <span class="hobby-tag">Art &amp; Vision</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// get_in_touch</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-sub">Have a project idea, job opportunity, or just want to say hi? My inbox is always open.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:utpalkant@email.com">utpalkant@email.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/utpalkant" target="_blank">github.com/utpalkant</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://linkedin.com/in/utpalkant" target="_blank">linkedin.com/in/utpalkant</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Location</h4>
+              <span>India 🇮🇳</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Collaboration / Job Offer" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Utpal<span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-socials">
+          <a href="https://github.com/utpalkant" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/utpalkant" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://twitter.com/utpalkant" target="_blank" rel="noopener"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Designed &amp; Built with <span class="heart">❤️</span> by <strong>Utpal Kant</strong></p>
+        <p class="footer-copy">© <span id="year"></span> All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

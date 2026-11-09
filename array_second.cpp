@@ -1,20 +1,22 @@
-#include<iostream>
-using namespace std;
-int main () {    
-int arr[5] = {10,25,8,40,30};
-int size = 5;
-int largest = arr[0];
-int slargest ;
-for(int i = 0; i<size;i++){
-    if(largest<arr[i]){
-        slargest = largest;
-        largest = arr[i];
-        //arr[i] = slargest;
+class Solution {
+public:
+    int secondLargest(vector<int>& arr) {
+
+        int largest = INT_MIN;
+        int slargest = INT_MIN;
+
+        for(int i = 0; i < arr.size(); i++) {
+
+            if(arr[i] > largest) {
+                slargest = largest;
+                largest = arr[i];
+            }
+
+            else if(arr[i] > slargest && arr[i] != largest) {
+                slargest = arr[i];
+            }
+        }
+
+        return slargest;
     }
-    else if(arr[i] > slargest && arr[i] != largest) {
-    slargest = arr[i];
-}
-}
-    cout<<"the second largest no is"<<slargest;
-    return 0;
-}
+};
